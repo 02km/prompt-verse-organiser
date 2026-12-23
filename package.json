@@ -1,0 +1,20 @@
+{
+  "name": "prompt-verse-organiser",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "tsx --test tests/*.test.ts",
+    "test:samples": "node --env-file=.env.local --import tsx src/test-samples.ts",
+    "start": "node --env-file=.env.local --import tsx src/bot.ts"
+  },
+  "dependencies": {
+    "grammy": "^1.35.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}

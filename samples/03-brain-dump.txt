@@ -1,0 +1,6 @@
+Innoverse AI Organiser - next ideas:
+- hook up google calendar sync so tasks with due dates create reminders automatically
+- maybe add a /whatnow command that suggests 1 quick win when I only have 15 mins
+- clean up README and add a screenshot of the Telegram inline buttons
+- think about supporting voice note transcription with Whisper later
+- check if SQLite or a single JSON file is cleaner for local testers
